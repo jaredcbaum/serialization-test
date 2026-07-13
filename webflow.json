@@ -1,0 +1,14 @@
+{
+  "cloud": {
+    "framework": "nextjs",
+    "workspace_id": "69a1fa25206295ed88d0c463"
+  },
+  "siteId": "69a8527778df147812f39db3",
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1783956141855,
+      "version": "2.0.0"
+    }
+  }
+}
